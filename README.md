@@ -30,7 +30,7 @@ Ensure the following libraries are installed via the Arduino IDE Library Manager
 
 ---
 
-## 🔒 Easter Egg: The "Ashi" Protocol
+## 🔒 Easter Egg:
 This console contains a highly classified, state-triggered cinematic sequence. It is hidden behind a two-step authentication process to ensure it is only viewed by the intended recipient.
 
 ### How to Trigger the Sequence:
@@ -48,7 +48,7 @@ This console contains a highly classified, state-triggered cinematic sequence. I
 > 
 > *"To be honest, my attendance only got better because of you."*
 > 
-> *"Ashi, Will you go on a date with me?"*
+> *"__CRUSH__, Will you go on a date with me?"*
 
 *(The system will remain locked on this final screen until the joystick switch is pressed to acknowledge the message).*
 
